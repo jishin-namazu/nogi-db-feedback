@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 站内意见反馈（免登录）
+    url: https://nogi-db.com/zh/feedback
+    about: 没有 GitHub 账号时可直接使用站内反馈页
+  - name: サイト内フィードバック（アカウント不要）
+    url: https://nogi-db.com/ja/feedback
+    about: GitHub アカウントをお持ちでない場合はこちらから送信できます

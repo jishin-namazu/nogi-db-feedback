@@ -1,0 +1,71 @@
+name: "[日本語] 不具合報告 (Bug)"
+description: "表示崩れ・操作不能・エラー・読み込み失敗などの不具合を報告する"
+title: "[Bug] "
+labels: ["bug", "lang: ja"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **ご記入にあたって**：タイトル先頭の `[Bug]` は残し、事象を簡潔にご記入ください（例：`[Bug] スマホ版セトリ展開時に表示が重なる`）。1 件につき 1 テーマでご投稿ください。
+  - type: input
+    id: page_url
+    attributes:
+      label: "該当ページの URL"
+      description: "不具合が発生したページの URL をご記入ください（サイトから移動した場合は自動入力されます）"
+      placeholder: "https://nogi-db.com/ja/..."
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: "端末の種類"
+      options:
+        - "スマートフォン（iOS）"
+        - "スマートフォン（Android）"
+        - "PC（Windows）"
+        - "PC（macOS）"
+        - "タブレット（iPad / Android）"
+        - "その他"
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: "ブラウザ・バージョン（任意）"
+      placeholder: "例：Safari 18 / Chrome 131 / LINE アプリ内ブラウザ"
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: "再現手順"
+      description: "不具合が発生するまでの操作手順を順にご記入ください"
+      placeholder: |
+        1. 〇〇ページを開く
+        2. 〇〇ボタンを押す
+        3. 〇〇が発生する
+    validations:
+      required: true
+  - type: textarea
+    id: expected_vs_actual
+    attributes:
+      label: "期待する動作と実際の挙動"
+      placeholder: |
+        期待する動作：...
+        実際の挙動：...
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: "スクリーンショット・エラー内容（任意）"
+      description: "画像のドラッグ＆ドロップまたは Ctrl+V 貼り付けに対応しています"
+    validations:
+      required: false
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: "送信前の確認"
+      options:
+        - label: "既存の Issue を検索し、重複していないことを確認しました"
+          required: true

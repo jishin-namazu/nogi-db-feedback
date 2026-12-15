@@ -1,0 +1,58 @@
+name: "[中文] 资料勘误 (Data)"
+description: "报告成员档案、公式照、歌曲歌词、公演歌单或握手会数据有误或遗漏"
+title: "[Data] "
+labels: ["data-correction", "lang: zh"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **填写说明**：请保留标题前缀 `[Data]` 并简述涉及条目（如 `[Data] 36 单收录曲作词信息有误`）。建议附上官方公告或可靠来源以便快速核实。
+  - type: input
+    id: page_url
+    attributes:
+      label: "相关页面链接"
+      description: "请填写需要勘误的页面完整网址（从站内跳转会自动预填）"
+      placeholder: "https://nogi-db.com/zh/..."
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: "资料分类"
+      options:
+        - "成员档案 / 公式照"
+        - "单曲 / 专辑 / 歌曲 / 歌词"
+        - "公演 / 歌单 / 场馆"
+        - "握手会 / 见面会完售"
+        - "博客 / 新闻 / 写真集"
+        - "其他"
+    validations:
+      required: true
+  - type: textarea
+    id: current_content
+    attributes:
+      label: "当前错误或遗漏内容"
+      placeholder: "说明页面当前显示的错误字段或缺失条目"
+    validations:
+      required: true
+  - type: textarea
+    id: expected_content
+    attributes:
+      label: "应修正或补充的内容"
+      placeholder: "填写准确的数据、日期、名称或文案"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "官方依据或参考截图（建议填写）"
+      description: "官网链接、官方公告、商品页链接，或直接粘贴截图"
+    validations:
+      required: false
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: "提交前确认"
+      options:
+        - label: "我已搜索现有 Issue，确认未重复提交"
+          required: true

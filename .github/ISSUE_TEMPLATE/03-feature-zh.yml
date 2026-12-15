@@ -1,0 +1,38 @@
+name: "[中文] 功能建议 (Feature)"
+description: "提出新功能、筛选优化或交互体验改进建议"
+title: "[Feature] "
+labels: ["enhancement", "lang: zh"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **填写说明**：请保留标题前缀 `[Feature]` 并简述核心建议（如 `[Feature] 成员详情页支持按期别切换`）。每条 Issue 仅提一项建议。
+  - type: input
+    id: page_url
+    attributes:
+      label: "关联页面链接（选填）"
+      placeholder: "https://nogi-db.com/zh/..."
+    validations:
+      required: false
+  - type: textarea
+    id: problem
+    attributes:
+      label: "使用场景与当前痛点"
+      placeholder: "说明在什么场景下遇到不便，或希望解决什么问题"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "期望的功能方案"
+      description: "具体说明期望的展示形式或交互方式（支持直接粘贴参考截图）"
+      placeholder: "描述期望的界面布局、筛选条件或操作流程"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: "提交前确认"
+      options:
+        - label: "我已搜索现有 Issue，确认未重复提交"
+          required: true

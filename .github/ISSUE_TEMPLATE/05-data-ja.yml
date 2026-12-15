@@ -1,0 +1,58 @@
+name: "[日本語] データ訂正 (Data)"
+description: "メンバー情報・公式写真・楽曲・歌詞・ライブ・ミーグリ完売情報の誤りや不足を報告する"
+title: "[Data] "
+labels: ["data-correction", "lang: ja"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **ご記入にあたって**：タイトル先頭の `[Data]` は残し、対象と内容を簡潔にご記入ください（例：`[Data] 36th 収録曲の作詞クレジット誤り`）。可能であれば公式発表などの出典を添えてください。
+  - type: input
+    id: page_url
+    attributes:
+      label: "該当ページの URL"
+      description: "訂正が必要なページの URL をご記入ください（サイトから移動した場合は自動入力されます）"
+      placeholder: "https://nogi-db.com/ja/..."
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: "データ種別"
+      options:
+        - "メンバー情報 / 公式写真"
+        - "シングル / アルバム / 楽曲 / 歌詞"
+        - "ライブ / セットリスト / 会場"
+        - "ミーグリ / 握手会完売"
+        - "ブログ / ニュース / 写真集"
+        - "その他"
+    validations:
+      required: true
+  - type: textarea
+    id: current_content
+    attributes:
+      label: "現在の誤り・不足内容"
+      placeholder: "現在表示されている誤った箇所や不足している項目をご記入ください"
+    validations:
+      required: true
+  - type: textarea
+    id: expected_content
+    attributes:
+      label: "正しい情報・追記内容"
+      placeholder: "正確な日付・表記・データ内容をご記入ください"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "根拠・出典（推奨）"
+      description: "公式サイト・公式発表の URL、または確認用スクリーンショット"
+    validations:
+      required: false
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: "送信前の確認"
+      options:
+        - label: "既存の Issue を検索し、重複していないことを確認しました"
+          required: true

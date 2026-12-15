@@ -1,0 +1,38 @@
+name: "[日本語] 機能要望 (Feature)"
+description: "新機能の追加・絞り込み改善・操作性向上のアイデアを提案する"
+title: "[Feature] "
+labels: ["enhancement", "lang: ja"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **ご記入にあたって**：タイトル先頭の `[Feature]` は残し、要望の概要をご記入ください（例：`[Feature] メンバー詳細で同期メンバーを前後移動したい`）。1 件につき 1 テーマでご投稿ください。
+  - type: input
+    id: page_url
+    attributes:
+      label: "関連ページの URL（任意）"
+      placeholder: "https://nogi-db.com/ja/..."
+    validations:
+      required: false
+  - type: textarea
+    id: problem
+    attributes:
+      label: "利用シーン・現在の課題"
+      placeholder: "どのような場面で不便を感じるか、解決したい課題をご記入ください"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "希望する機能・改善案"
+      description: "希望する表示形式や操作手順を具体的にご記入ください（参考画像の貼り付け可）"
+      placeholder: "希望するレイアウト、絞り込み条件、操作フローなど"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: "送信前の確認"
+      options:
+        - label: "既存の Issue を検索し、重複していないことを確認しました"
+          required: true
